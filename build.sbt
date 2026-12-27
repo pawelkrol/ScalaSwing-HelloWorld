@@ -10,7 +10,7 @@ lazy val root = (project in file(".")).settings(
     "-language:implicitConversions",
     "-unchecked",
     "-Xfatal-warnings"),
-  version := "1.0.0")
+  version := "1.0.1-SNAPSHOT")
 
 run / fork := true
 

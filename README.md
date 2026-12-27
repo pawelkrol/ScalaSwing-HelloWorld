@@ -8,7 +8,7 @@ This `Hello World` application is set up with [sbt 1.7.1] as a build tool, [sbt-
 VERSION
 -------
 
-Version 1.0.0 (2022-08-28)
+Version 1.0.1-SNAPSHOT (2026-12-27)
 
 INSTALLATION
 ------------
@@ -17,21 +17,21 @@ Add the following automatic export to your `~/.bash_profile`:
 
     export _JAVA_OPTIONS="-Xms1024m -Xmx2G -Xss256m"
 
-Install JMods for OpenJDK 17 to be able to use [ProGuard]:
+Install JMods for OpenJDK 25 to be able to use [ProGuard]:
 
-    $ sudo dnf install java-17-openjdk-jmods
+    $ sudo dnf install java-25-openjdk-jmods
 
 In order to build and run an application JAR type the following:
 
     $ git clone git://github.com/pawelkrol/ScalaSwing-HelloWorld.git
     $ cd ScalaSwing-HelloWorld
     $ sbt clean update compile test package proguard:proguard run
-    $ java -Dfile.encoding=UTF8 -jar target/scala-3.1.3/proguard/helloworld-1.0.0.jar
+    $ java -Dfile.encoding=UTF8 -jar target/scala-3.1.3/proguard/helloworld-1.0.1-SNAPSHOT.jar
 
 COPYRIGHT AND LICENCE
 ---------------------
 
-Copyright (C) 2014-2022 by Pawel Krol.
+Copyright (C) 2014-2026 by Pawel Krol.
 
 This library is free open source software; you can redistribute it and/or modify it under [the same terms] as Scala itself, either Scala version 3.1.3 or, at your option, any later version of Scala you may have available.
 
